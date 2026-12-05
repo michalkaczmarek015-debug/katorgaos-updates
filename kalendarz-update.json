@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "message": "Witaj w kalendarzu! To pierwsza paczka aktualizacji.",
+  "themes": {},
+  "gifts": {
+    "stickers": ["🎿"],
+    "chengyu": [
+      { "h": "一年之计在于春", "p": "yì nián zhī jì zài yú chūn", "pl": "plan na cały rok zaczyna się wiosną" }
+    ]
+  }
+}
