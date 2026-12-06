@@ -1,25 +1,27 @@
-{
-  "updates": [
-    {
-      "serial": 1,
-      "id": "KOS-2026-001",
-      "channel": "stable",
-      "title": "Nowe logo i tapety katorgaOS",
-      "notes": "Logo K ze smokiem i dwie nowe tapety",
-      "url": "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-001.zip",
-      "sha256": "138eccb3b41e1df8b4800abec6151ca8731dfc90bb0ff97144e241d1eb872bb6",
-      "planned": false,
-      "applyWallpaper": "katorgaOS black.png"
-    },
-    {
-      "serial": 2,
-      "id": "KOS-2026-002",
-      "channel": "stable",
-      "title": "Kalendarz adwentowy chiński",
-      "notes": "Wioska z oknami, quiz na każdy dzień, skrzynie z prezentami, motywy zmieniające się z dniem",
-      "url": "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/kalendarz_online.zip",
-      "sha256": "3C1EA78D349C0C27A743194CE9045E02EA330D5973C83CE4E3219A9D91233D1A",
-      "planned": false
-    }
-  ]
+﻿{
+    "updates":  [
+                    {
+                        "serial":  1,
+                        "id":  "KOS-2026-001",
+                        "channel":  "stable",
+                        "title":  "Nowe logo i tapety katorgaOS",
+                        "notes":  "Logo K ze smokiem i dwie nowe tapety",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-001.zip",
+                        "sha256":  "138eccb3b41e1df8b4800abec6151ca8731dfc90bb0ff97144e241d1eb872bb6",
+                        "planned":  false,
+                        "applyWallpaper":  "katorgaOS black.png"
+                    },
+                    {
+                        "serial":  2,
+                        "id":  "KOS-2026-002",
+                        "channel":  "stable",
+                        "kind":  "content",
+                        "title":  "Kalendarz adwentowy",
+                        "notes":  "",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-002.zip",
+                        "sha256":  "6462f88ed8d9fe42b828d3ae97ae6c37be5b25ae6595dbe33e19b9e626ea7b6c",
+                        "planned":  false,
+                        "signature":  "jtZmQrC2zzvI6IBvdWMfd50lY8pDzMkOAyGg3iNq7Ugn/6vannLZcZLverxo87P7vUYp4JIkPp6ZiXJHSxbhUg=="
+                    }
+                ]
 }
