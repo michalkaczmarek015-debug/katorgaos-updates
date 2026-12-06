@@ -34,6 +34,18 @@
                         "sha256":  "81cb97e1c0a57fe112a074555457bbd500abe98d59d462e0dfea864b50031b8b",
                         "planned":  false,
                         "signature":  "J9N87LZVb6FaR5maW1m6+QFesBquff/KaEMgHyOJDNMLKRj0ZekOlgrVmdPSwT/76pnjdDVaF4NYa5zsSNkdkw=="
+                    },
+                    {
+                        "serial":  4,
+                        "id":  "KOS-2026-004",
+                        "channel":  "stable",
+                        "kind":  "app",
+                        "title":  "Aktualizacja jak w Windowsie",
+                        "notes":  "Nowe okno aktualizacji i poprawki",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-004.zip",
+                        "sha256":  "5c20874a36de14d632240df2a30bb31adc58faab6997f461335bfe96c3d91733",
+                        "planned":  false,
+                        "signature":  "ycqkHFQGSRdJv8oxJC1Er0+lAW4e74+HHzJwdNKunAYcEF2+fbL0LOvhc1Wk3umxFxIwt3DoU1WFbx2cUkknmw=="
                     }
                 ]
 }
