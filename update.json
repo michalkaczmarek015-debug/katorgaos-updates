@@ -46,6 +46,30 @@
                         "sha256":  "5c20874a36de14d632240df2a30bb31adc58faab6997f461335bfe96c3d91733",
                         "planned":  false,
                         "signature":  "ycqkHFQGSRdJv8oxJC1Er0+lAW4e74+HHzJwdNKunAYcEF2+fbL0LOvhc1Wk3umxFxIwt3DoU1WFbx2cUkknmw=="
+                    },
+                    {
+                        "serial":  5,
+                        "id":  "KOS-2026-005",
+                        "channel":  "insider",
+                        "kind":  "app",
+                        "title":  "Aktualizacja wygladu",
+                        "notes":  "Animowane tlo, pory roku, slowko dnia",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-005.zip",
+                        "sha256":  "cc2b8ebc7069055b09654603a4b2dbfcbad296a0ca61c06e0d3f4ad1a525ceac",
+                        "planned":  false,
+                        "signature":  "RWM3THL3Fu2KFzpsPZAOxO5ZVuzlgUOr4OGPaWD0Br8hsFsWi54fBVjIjzYsUTtz+d7W3oKxlS4rJTUA7shMoA=="
+                    },
+                    {
+                        "serial":  6,
+                        "id":  "KOS-2026-006",
+                        "channel":  "insider",
+                        "kind":  "content",
+                        "title":  "Tapety sezonowe",
+                        "notes":  "",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-006.zip",
+                        "sha256":  "6f01500cd3e6c2ebccb98cbef2d7f664fe31732063dfdc4645700dcbd485febe",
+                        "planned":  false,
+                        "signature":  "O8Qqtw1NN4mZ9f5mCDi+LSt4ECWJPjssVpsXJdQgoes/p2D4CsBj+eXIBzM+9QraMmVu4zgP8Ki2UmAscrYwHQ=="
                     }
                 ]
 }
