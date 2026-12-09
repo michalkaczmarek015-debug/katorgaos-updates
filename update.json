@@ -82,6 +82,18 @@
                         "sha256":  "531de83d40105788967f3c7acd45e2871eb5223fb6c30ca4f2e106a71d949b93",
                         "planned":  false,
                         "signature":  "ey5rkE950AQ9P/3P+gB5W1+ByXryztjPtErXnpAH/aHLMOKKMeeZnC+4GHYjHAATtrN2SlG+DA8VJLcfoS36yQ=="
+                    },
+                    {
+                        "serial":  8,
+                        "id":  "KOS-2026-008",
+                        "channel":  "insider",
+                        "kind":  "app",
+                        "title":  "Poprawka kreatora",
+                        "notes":  "Dzialaja przyciski w kreatorze",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-008.zip",
+                        "sha256":  "ef0dd095db8ad6b8852992a562131c61eeb84118fbdeab86215cd11332241cfd",
+                        "planned":  false,
+                        "signature":  "4U8UfsLrtBUy6aPfa2DUEw4hfBPb9YTz8yyek6HO0lVCgaFeRBOtER+DZcB+QJNw37z3o51nEv9JzQEK2wFXtQ=="
                     }
                 ]
 }
