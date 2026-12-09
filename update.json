@@ -70,6 +70,18 @@
                         "sha256":  "6f01500cd3e6c2ebccb98cbef2d7f664fe31732063dfdc4645700dcbd485febe",
                         "planned":  false,
                         "signature":  "O8Qqtw1NN4mZ9f5mCDi+LSt4ECWJPjssVpsXJdQgoes/p2D4CsBj+eXIBzM+9QraMmVu4zgP8Ki2UmAscrYwHQ=="
+                    },
+                    {
+                        "serial":  7,
+                        "id":  "KOS-2026-007",
+                        "channel":  "insider",
+                        "kind":  "app",
+                        "title":  "Start i terminal",
+                        "notes":  "Kreator, komendy slowo i quiz, dzwiek klikniec",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-007.zip",
+                        "sha256":  "531de83d40105788967f3c7acd45e2871eb5223fb6c30ca4f2e106a71d949b93",
+                        "planned":  false,
+                        "signature":  "ey5rkE950AQ9P/3P+gB5W1+ByXryztjPtErXnpAH/aHLMOKKMeeZnC+4GHYjHAATtrN2SlG+DA8VJLcfoS36yQ=="
                     }
                 ]
 }
