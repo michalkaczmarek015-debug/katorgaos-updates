@@ -118,6 +118,18 @@
                         "sha256":  "47e2a599ae909b3d9099b26f7d92048a8d729233aac8665304c4e71077b70681",
                         "planned":  false,
                         "signature":  "WyVYOpce6moyXHC7JgnkW3VxxkxvI3+cSPYjppBvkArYNbyANBtG+aKvqhIDLJCA1Nb2lx75v6FHjqdferufRw=="
+                    },
+                    {
+                        "serial":  11,
+                        "id":  "KOS-2026-011",
+                        "channel":  "insider",
+                        "kind":  "app",
+                        "title":  "Long z Gemini",
+                        "notes":  "Darmowe AI w Longu: Gemini i Ollama",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-011.zip",
+                        "sha256":  "76da973eb3baaa92132d6a9d3719c4083d12a7f498452121e478536c7e64acec",
+                        "planned":  false,
+                        "signature":  "dwJAxYkJWa4vKeh5rp9UjPuzcY9U3S2ACQGf3GDot4HK2mDBKCBWfW7vGqF8Ucm4Fj3HXEKaJI+iVoV5VPxfcA=="
                     }
                 ]
 }
