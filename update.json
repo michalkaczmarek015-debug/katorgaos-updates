@@ -130,6 +130,18 @@
                         "sha256":  "76da973eb3baaa92132d6a9d3719c4083d12a7f498452121e478536c7e64acec",
                         "planned":  false,
                         "signature":  "dwJAxYkJWa4vKeh5rp9UjPuzcY9U3S2ACQGf3GDot4HK2mDBKCBWfW7vGqF8Ucm4Fj3HXEKaJI+iVoV5VPxfcA=="
+                    },
+                    {
+                        "serial":  12,
+                        "id":  "KOS-2026-012",
+                        "channel":  "insider",
+                        "kind":  "app",
+                        "title":  "Long asystent",
+                        "notes":  "Long zamiast Spotlight, komendy spania, kalkulator, szybsze AI",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-012.zip",
+                        "sha256":  "d3e2bd9d6aeba3d8c6ad3574ea287a520d3b820a577d43b6991a57c8c385b5ac",
+                        "planned":  false,
+                        "signature":  "nieDweYlhhskemWcvJ0L/zJWDidi7LQfv6I4YK5zJLaHRmhbhcVt+YDvEs1FH/VmRGC0Iz2/gRH7TAg39JPJ4A=="
                     }
                 ]
 }
