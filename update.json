@@ -106,6 +106,18 @@
                         "sha256":  "89d1c0980a90c3848f4634b2e55c137348314378f828ab91aea98dc455a66e52",
                         "planned":  false,
                         "signature":  "lEJoSeQwyYS3pnzI26xjxuNJ0Cq6/xthn1x5SSE2cyVqHDXxG2baKSyka0cDI4FvYX1ctEmiPeOwMy27lP79qA=="
+                    },
+                    {
+                        "serial":  10,
+                        "id":  "KOS-2026-010",
+                        "channel":  "insider",
+                        "kind":  "app",
+                        "title":  "Insider 27H2",
+                        "notes":  "Szklany wyglad, Pogoda, Long z AI, ikona, dziennik bledow",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-010.zip",
+                        "sha256":  "47e2a599ae909b3d9099b26f7d92048a8d729233aac8665304c4e71077b70681",
+                        "planned":  false,
+                        "signature":  "WyVYOpce6moyXHC7JgnkW3VxxkxvI3+cSPYjppBvkArYNbyANBtG+aKvqhIDLJCA1Nb2lx75v6FHjqdferufRw=="
                     }
                 ]
 }
