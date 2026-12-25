@@ -166,6 +166,18 @@
                         "sha256":  "a4b5619578f9bd2c5e3d5dea3f5c2844a88f8559718c468e4263b7dcfe62e83f",
                         "planned":  false,
                         "signature":  "9cPLrZYip+Cygbvw4kofG5JvIEDpgkg66RIggNSCIUxYMkZpmamLnU5vf6Dq1CYTZNU8d9U+tE9Cu14pIn0NZA=="
+                    },
+                    {
+                        "serial":  15,
+                        "id":  "KOS-2026-015",
+                        "channel":  "insider",
+                        "kind":  "app",
+                        "title":  "Panel, sieci i Speedrun",
+                        "notes":  "Przyciski, programy, Wi-Fi, Katorga 3",
+                        "url":  "https://raw.githubusercontent.com/michalkaczmarek015-debug/katorgaos-updates/main/KOS-2026-015.zip",
+                        "sha256":  "246274a77602d93ed54f9877dac7109e68d7a41e1c8809460d1f399c48313b2b",
+                        "planned":  false,
+                        "signature":  "As4hV/bzspvKacCKuPgE6Uiv3MrBr2gbiti7Bs5X+zVvR5GpaoAL8LI3HuEbdvbe0wAh3XXeiRrQudDwdQg9jA=="
                     }
                 ]
 }
